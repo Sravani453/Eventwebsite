@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us | Vivah Events</title>
+  <!-- include shared navbar styles first -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/about.css">
+</head>
+<body>
+
+<!-- NAVBAR (copied from index.html) -->
+<header class="navbar">
+
+  <!-- LOGO -->
+  <a href="index.html" class="logo-link">
+    <div class="logo">
+      🎤 <span>VIVAH</span>
+      <small>EVENT MANAGEMENT</small>
+    </div>
+  </a>
+
+  <!-- MENU -->
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a class="active" href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="index.html">Contact</a>
+  </nav>
+
+  <!-- ICONS -->
+  <div class="icons">
+    <div class="circle">👤</div>
+    <div class="circle">🔍</div>
+  </div>
+
+</header>
+
+<!-- HERO -->
+<section class="about-hero">
+  <div class="hero-glass">
+    <h1>Celebrations Crafted With Heart</h1>
+    <p>Professional event planning driven by emotion, culture, and precision</p>
+  </div>
+</section>
+
+<!-- OUR TEAM (kept immediately after HERO) -->
+<section class="our-team">
+  <h2>Meet Our Team</h2>
+  <p class="team-subtitle">Passionate professionals dedicated to your celebration</p>
+
+  <div class="team-grid">
+    <div class="team-member">
+      <img src="../assets/djevent.jpg" alt="Priya Sharma">
+      <h3>Priya Sharma</h3>
+      <p>Event Coordinator</p>
+    </div>
+
+    <div class="team-member">
+      <img src="../assets/mandhirwedding.webp" alt="Rajesh Kumar">
+      <h3>Rajesh Kumar</h3>
+      <p>Creative Director</p>
+    </div>
+
+    <div class="team-member">
+      <img src="../assets/birthdayevent.jpg" alt="Anjali Patel">
+      <h3>Anjali Patel</h3>
+      <p>Vendor Manager</p>
+    </div>
+
+    <div class="team-member">
+      <img src="../assets/holi.jpg" alt="Vikram Singh">
+      <h3>Vikram Singh</h3>
+      <p>On-Site Supervisor</p>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS WE HANDLE (moved before VALUES) -->
+<section class="events-we-handle">
+  <h2>Events We Handle</h2>
+  <p class="section-subtitle">From intimate gatherings to grand celebrations</p>
+
+  <div class="events-cards-grid">
+    <div class="event-type-card">
+      <div class="event-card-image">
+        <img src="https://imgcdn.bookmywed.in/UploadImages/vendor/a7de301f-f7cf-4005-8008-755735a69f28-gallery.jpeg" alt="Wedding Event">
+        <div class="event-overlay">
+          <h3>💒 Weddings</h3>
+          <ul class="event-list">
+            <li>Venue & décor design</li>
+            <li>Vendor coordination (catering, photography)</li>
+            <li>Timeline, rehearsal & on-site management</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="event-type-card">
+      <div class="event-card-image">
+        <img src="https://www.partyone.in/suploads/2024/Jun/26/38857/1719365590IMG_E7413.webp" alt="Birthday Event">
+        <div class="event-overlay">
+          <h3>🎉 Birthday & Celebrations</h3>
+          <ul class="event-list">
+            <li>Theme & décor planning</li>
+            <li>Entertainment & games coordination</li>
+            <li>Cake, catering & guest management</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="event-type-card">
+      <div class="event-card-image">
+        <img src="https://png.pngtree.com/thumb_back/fw800/background/20251101/pngtree-a-dj-performs-on-stage-with-crowd-enjoying-laser-and-light-image_20174876.webp" alt="DJ Event">
+        <div class="event-overlay">
+          <h3>🎤 DJ & Entertainment</h3>
+          <ul class="event-list">
+            <li>Professional DJ & sound setup</li>
+            <li>Lighting, stage & visual effects</li>
+            <li>Live acts, MC & schedule coordination</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="event-type-card">
+      <div class="event-card-image">
+        <img src="https://th-i.thgim.com/public/incoming/i683fm/article66119010.ece/alternates/FREE_1200/6726_5_11_2022_21_29_53_1_VZDANCE06.JPG" alt="Cultural Event">
+        <div class="event-overlay">
+          <h3>🏛 Cultural & Traditional</h3>
+          <ul class="event-list">
+            <li>Ritual & program coordination</li>
+            <li>Traditional décor & seating plans</li>
+            <li>Vendor & priest arrangements</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REPLACED: VALUES -> interactive tabs (About Event / How We Work / Benefits) -->
+<section class="about-values">
+  <div class="values-container">
+    <h2 class="values-title">Why Vivah Events?</h2>
+    <p class="values-subtitle">Discover how we create unforgettable celebrations</p>
+
+    <div class="values-tabs">
+      <div class="values-buttons" role="tablist" aria-label="Event info tabs">
+        <button class="val-btn active" data-tab="about-event" role="tab" aria-selected="true">
+          <span class="btn-icon">🎨</span>
+          <span class="btn-text">About Event</span>
+        </button>
+        <button class="val-btn" data-tab="how-we-work" role="tab" aria-selected="false">
+          <span class="btn-icon">⏱</span>
+          <span class="btn-text">How We Work</span>
+        </button>
+        <button class="val-btn" data-tab="benefits" role="tab" aria-selected="false">
+          <span class="btn-icon">🤝</span>
+          <span class="btn-text">Benefits</span>
+        </button>
+      </div>
+
+      <div class="values-panels">
+        <div class="val-panel active" id="about-event" role="tabpanel">
+          <h3>Creative Event Design & Conceptualization</h3>
+          <p>We create stunning, personalized celebrations that perfectly reflect your vision and culture. Each event is thoughtfully designed with attention to every detail—from concept to execution. Your story deserves to be told beautifully.</p>
+          <ul class="panel-list">
+            <li>
+              <span class="list-icon">🎨</span>
+              <span class="list-content">
+                <strong>Tailored Theme Development</strong>
+                <span class="list-desc">Custom concepts and mood boards tailored to your unique vision and personality</span>
+              </span>
+            </li>
+            <li>
+              <span class="list-icon">🏗️</span>
+              <span class="list-content">
+                <strong>Complete Production Management</strong>
+                <span class="list-desc">Full décor, lighting, staging and AV coordination for seamless execution</span>
+              </span>
+            </li>
+            <li>
+              <span class="list-icon">🌏</span>
+              <span class="list-content">
+                <strong>Tradition Meets Innovation</strong>
+                <span class="list-desc">Honoring cultural heritage while embracing contemporary design trends</span>
+              </span>
+            </li>
+            <li>
+              <span class="list-icon">💎</span>
+              <span class="list-content">
+                <strong>Smart Budget Optimization</strong>
+                <span class="list-desc">Premium experiences within your financial parameters without compromise</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="val-panel" id="how-we-work" role="tabpanel" hidden>
+          <h3>Structured Planning & Execution</h3>
+          <p>Our proven 5-step process ensures seamless coordination from start to finish, with dedicated team support at every stage of your event journey.</p>
+          <ol class="panel-list">
+            <li>
+              <span class="step-content">
+                <strong>Discovery Meeting:</strong> We listen to your vision, understand your budget, guest count and special requirements
+              </span>
+            </li>
+            <li>
+              <span class="step-content">
+                <strong>Concept & Design:</strong> Present tailored creative concepts, timelines, vendor recommendations and detailed proposals
+              </span>
+            </li>
+            <li>
+              <span class="step-content">
+                <strong>Planning Phase:</strong> Finalize all vendors, conduct rehearsals, verify logistics and manage all coordination details
+              </span>
+            </li>
+            <li>
+              <span class="step-content">
+                <strong>Event Execution:</strong> On-site command-center led management with dedicated coordinators ensuring flawless execution
+              </span>
+            </li>
+            <li>
+              <span class="step-content">
+                <strong>Post-Event Wrap:</strong> Photo/video delivery, guest feedback collection and comprehensive event review
+              </span>
+            </li>
+          </ol>
+        </div>
+
+        <div class="val-panel" id="benefits" role="tabpanel" hidden>
+          <h3>Why Choose Vivah Events</h3>
+          <p>Experience complete peace of mind with our comprehensive event solutions backed by expertise, transparency and dedicated support throughout your celebration.</p>
+          <ul class="panel-list">
+            <li>
+              <span class="list-icon">✓</span>
+              <span class="list-content">
+                <strong>Stress-Free Planning</strong>
+                <span class="list-desc">We handle every detail end-to-end so you can focus on enjoying your celebration</span>
+              </span>
+            </li>
+            <li>
+              <span class="list-icon">✓</span>
+              <span class="list-content">
+                <strong>Transparent Pricing</strong>
+                <span class="list-desc">Clear, detailed proposals with zero hidden costs or surprise charges</span>
+              </span>
+            </li>
+            <li>
+              <span class="list-icon">✓</span>
+              <span class="list-content">
+                <strong>Trusted Vendor Network</strong>
+                <span class="list-desc">Vetted, reliable partners we trust for catering, photography, entertainment and more</span>
+              </span>
+            </li>
+            <li>
+              <span class="list-icon">✓</span>
+              <span class="list-content">
+                <strong>Cultural Expertise</strong>
+                <span class="list-desc">Deep understanding of Indian traditions, rituals and contemporary event trends</span>
+              </span>
+            </li>
+            <li>
+              <span class="list-icon">✓</span>
+              <span class="list-content">
+                <strong>Dedicated Support</strong>
+                <span class="list-desc">Single point of contact and personal attention throughout your planning journey</span>
+              </span>
+            </li>
+            <li>
+              <span class="list-icon">✓</span>
+              <span class="list-content">
+                <strong>Unique Experiences</strong>
+                <span class="list-desc">Customized events tailored to your personality, audience and brand values</span>
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="about-cta">
+  <h2>Plan Your Event With Confidence</h2>
+  <p>
+    Let our experienced team handle the details while you enjoy the celebration
+  </p>
+  <a href="contact.html">Get in Touch</a>
+</section>
+
+<!-- Add script to toggle panels -->
+<script>
+  (function(){
+    const buttons = document.querySelectorAll('.val-btn');
+    const panels = document.querySelectorAll('.val-panel');
+
+    function activate(tab) {
+      // Update buttons
+      buttons.forEach(b => {
+        const isActive = b.dataset.tab === tab;
+        b.classList.toggle('active', isActive);
+        b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+      });
+      
+      // Update panels - hide all, then show active
+      panels.forEach(p => {
+        const isActive = p.id === tab;
+        p.classList.toggle('active', isActive);
+        
+        if(isActive) {
+          p.removeAttribute('hidden');
+          p.style.display = 'block';
+        } else {
+          p.setAttribute('hidden', '');
+          p.style.display = 'none';
+        }
+      });
+    }
+
+    // Initialize: set first tab as active
+    buttons.forEach((btn, idx) => {
+      if(idx === 0) {
+        btn.classList.add('active');
+        activate(btn.dataset.tab);
+      }
+      btn.addEventListener('click', () => activate(btn.dataset.tab));
+    });
+  })();
+</script>
+
+</body>
+</html>

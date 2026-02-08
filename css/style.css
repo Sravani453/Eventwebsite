@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== OUR EVENTS SECTION ===== */
+.events-section {
+  background: #0e0e0e;
+  padding: 80px 0;
+}
+
+.events-title {
+  text-align: center;
+  color: white;
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+/* Scroll area */
+.scroll-container {
+  width: 90%;
+  margin: auto;
+  overflow: hidden;
+}
+
+/* Track */
+.scroll-track {
+  display: flex;
+  gap: 25px;
+}
+
+/* Event cards */
+.event-card {
+  width: 280px;
+  height: 420px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+  transition: transform 0.4s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Images */
+.event-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* ================= OUR EVENTS SLIDER ================= */
+
+.events-section {
+  background: #0e0e0e;
+  padding: 80px 0;
+}
+
+.events-title {
+  text-align: center;
+  color: white;
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+/* slider window */
+.scroll-container {
+  width: 90%;
+  margin: auto;
+  overflow: hidden;   /* VERY IMPORTANT */
+}
+
+/* moving track */
+.scroll-track {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+/* ================= NAVBAR ================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 18px 60px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo-link {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+.logo span {
+  color: orange;
+  font-size: 22px;
+}
+
+.logo small {
+  display: block;
+  font-size: 10px;
+  color: #ccc;
+  letter-spacing: 1px;
+}
+
+/* MENU */
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 14px;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: orange;
+}
+
+/* ICONS */
+.icons {
+  display: flex;
+  gap: 12px;
+}
+
+.circle {
+  width: 36px;
+  height: 36px;
+  border: 2px solid orange;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: orange;
+  cursor: pointer;
+}
+/* ================= OUR EVENTS SECTION ================= */
+
+.events-section {
+  background-color: #0e0e0e;   /* dark background */
+  padding: 80px 0;
+}
+
+.events-title {
+  text-align: center;
+  color: #ffffff;              /* WHITE text */
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.events-subtitle {
+  text-align: center;
+  color: #bbbbbb;              /* LIGHT GREY text */
+  font-size: 16px;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+}
+
